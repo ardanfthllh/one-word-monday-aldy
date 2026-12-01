@@ -8,6 +8,8 @@ import os
 
 # The competition gate: UTF-8 text, 1 to 16 characters, exactly one
 # word or one emoji, not only white space.
+# Verified locally 2026-12-01: the picked word is "rebooting",
+# 9 characters, one word, inside the gate.
 MAX_CHARS = 16
 
 # Candidate words, each scored on the judge's brief: how sharply it
